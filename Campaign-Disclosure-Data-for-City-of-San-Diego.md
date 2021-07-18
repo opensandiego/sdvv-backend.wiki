@@ -125,8 +125,12 @@ Another example with an amending filling:
 
 The amends_orig_id and amends_prev_id fields contain an object with an orig_id field that refers to another filings filing_id field.
 
+### Transactions within a filing
+The following request URL with a filing_id returns: {"success":true,"data":[]} but does not contain any items within the data array.
+https://efile.sandiego.gov/api/v1/public/campaign-search/candidate/filing/list/3feaebfd-4f30-4e2d-935d-d51016fcde99
 
-Request URL patterns:
+
+### Request URL patterns:
 * https://efile.sandiego.gov/api/v1/public/campaign-search/election/list
 * https://efile.sandiego.gov/api/v1/public/campaign-search/candidate/list/<election_id>
 * https://efile.sandiego.gov/api/v1/public/campaign-search/candidate/filing/list/<coe_id>?type=candidate

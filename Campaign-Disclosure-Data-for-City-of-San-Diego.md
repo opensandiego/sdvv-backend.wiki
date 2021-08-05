@@ -64,7 +64,7 @@ The 'City Council San Diego - Dist 9' array contains the following fields:
 * title: null
 
 ### List of Filings for a Candidate
-If a link to a candidate from the list on under the office is click you will go to a URL similar to:
+If a link to a candidate from the list under the office is clicked you will go to a URL similar to:
 https://efile.sandiego.gov/public/search/campaign/filings/5a259372-ba59-4c89-b005-02950bd545a7?type=candidate&entity_name=Kelvin%20Barrios
 
 The 'entity_name=' field is optional. The candidates 'coe_id' field is part of the request URL.
